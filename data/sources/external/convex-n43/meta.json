@@ -1,5 +1,5 @@
 {
  "ref": "August Zonkjer, AI-assisted search campaign, December 2026",
  "credit": "August Zonkjer, December 2026",
- "note": "Found by an AI-assisted search directed by August Zonkjer; the code was written and run by Claude (Anthropic). It starts from the circle solution with the same number of points, re-optimised over convex regions by ruin-and-recreate search, LP polishing and Newton iteration."
+ "note": "Found by an AI-assisted search directed by August Zonkjer; the code was written and run by Claude (Anthropic). It starts from a 44-point arrangement with 11-fold rotational and no mirror symmetry; one point was removed and the rest re-optimised over convex regions by ruin-and-recreate search, LP polishing and Newton iteration."
 }
