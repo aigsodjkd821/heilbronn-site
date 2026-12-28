@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 22 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site for n-1, n and n+1",
- "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
- "note": "Interior-point basin hopping over order types, started from this site's neighbouring entries; 84 active triangles. The minimum over all triples was checked in exact rational arithmetic. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
+ "ref": "August Zonkjer, AI-assisted search campaign, December 2026",
+ "credit": "August Zonkjer, December 2026",
+ "note": "Found by an AI-assisted search directed by August Zonkjer; the code was written and run by Claude (Anthropic). It starts from a 44-point arrangement with 11-fold rotational and no mirror symmetry; the symmetry was released, points were removed or added as needed, and the points were re-optimised over convex regions by ruin-and-recreate search, LP polishing and Newton iteration."
 }
